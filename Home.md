@@ -9,7 +9,7 @@ This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) synt
 The wiki itself is actually a git repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
 
 Go ahead and try:
-Test link [Click me](/about/)
+Test link [Click me](/EvilBeaver/1script/wiki/about/)
 ```
 $ git clone https://EvilBeaver@bitbucket.org/EvilBeaver/1script.git/wiki
 ```
