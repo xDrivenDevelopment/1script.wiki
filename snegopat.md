@@ -4,15 +4,15 @@
 
 ## Оглавление
 
-* [Подключение к системе](#connect)
-* [Разработка аддинов](#files)
-	* [Текстовые скрипты на языке 1С](#scripts)
-	* [Разработка форм на языке 1С](#forms)
-* [Программное окружение](#env)
-	* [Доступ к Snegopat API](#sneg)
-	* [Переменная *ЭтотОбъект*](#thisobj)
-	* [Создание объектов платформы с помощью оператора "Новый"](#v8new)
-	* [Доступ к объекту "Форма" из кода формы](#thisform) 
+* [Подключение к системе](/EvilBeaver/1script/wiki/snegopat#markdown-header-_1)
+* [Разработка аддинов](/EvilBeaver/1script/wiki/snegopat#markdown-header-_2)
+	* [Текстовые скрипты на языке 1С](/EvilBeaver/1script/wiki/snegopat#markdown-header-1)
+	* [Разработка форм на языке 1С](/EvilBeaver/1script/wiki/snegopat#markdown-header-1_1)
+* [Программное окружение](/EvilBeaver/1script/wiki/snegopat#markdown-header-_8)
+	* [Доступ к Snegopat API](/EvilBeaver/1script/wiki/snegopat#markdown-header-snegopat-api)
+	* [Переменная *ЭтотОбъект*](/EvilBeaver/1script/wiki/snegopat#markdown-header-_11)
+	* [Создание объектов платформы с помощью оператора "Новый"](/EvilBeaver/1script/wiki/snegopat#markdown-header-_12)
+	* [Доступ к объекту "Форма" из кода формы](/EvilBeaver/1script/wiki/snegopat#markdown-header-_13) 
 
 ## Подключение к системе
 ScriptEngine.Snegopat.dll - это DLL-addin, который необходимо загрузить в Снегопат. Для этого нужно прописать в addins.ini строку: *dll:<путь к ScriptEngine.Snegopat.dll>*
