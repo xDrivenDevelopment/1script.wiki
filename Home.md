@@ -22,3 +22,10 @@
 	* [Выполнение сценариев в командной строке](/EvilBeaver/1script/wiki/Standalone/)
 	* [Интеграция с проектом "Снегопат"](/EvilBeaver/1script/wiki/snegopat) 
 	* [Организация приемочного тестирования](https://bitbucket.org/EvilBeaver/1script/wiki/%D0%A2%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5)
+* [Примеры скриптов](samples)
+
+##Скачать OneScript
+
+[Стабильная опубликованная версия](https://bitbucket.org/EvilBeaver/1script/downloads).
+
+[Текущая разрабатываемая версия (night-build)](ftp://beaversoft.ru:2011/OneScript)
