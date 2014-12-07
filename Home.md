@@ -29,7 +29,7 @@
 
 [Стабильная опубликованная версия](https://bitbucket.org/EvilBeaver/1script/downloads).
 
-[Текущая разрабатываемая версия (night-build)](ftp://beaversoft.ru:2011/OneScript)
+[Текущая разрабатываемая версия (night-build)](http://ci.silverbulleters.org/job/1Script-Develop-Build/lastSuccessfulBuild/artifact/dist/)
 
 ## Обсудить возможность и задать вопросы
 
