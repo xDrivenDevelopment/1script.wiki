@@ -4,8 +4,12 @@
 
     cmd.exe /c C:\Projects\1script\tests\start.cmd "$(FULL_CURRENT_PATH)" 
 
+или
+
+    "C:\Program Files (x86)\OneScript\oscript.exe" "$(CURRENT_DIRECTORY)\start.os" -run "$(FULL_CURRENT_PATH)"
+
 В случае ошибок в тестах/файле будет выдано окно консоли с описанием ошибки. 
 
 ## Пример запуска всех приемочных тестов ###
 
-    cmd /c C:\Projects\1script\tests\start-all.cmd "$(FULL_CURRENT_PATH)" notpause
+    "C:\Program Files (x86)\OneScript\oscript.exe" "$(CURRENT_DIRECTORY)\start.os" -runall "$(CURRENT_DIRECTORY)"
