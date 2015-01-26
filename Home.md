@@ -35,3 +35,39 @@
 ## Обсудить возможность и задать вопросы
 
 [Форум поддержки](http://xdd.silverbulleters.org/c/razvertyvanie/1script)
+
+## Скрипты для автоматизированного обновления
+
+* Windows
+
+```
+#!c#
+
+//:TODO
+
+```
+
+* Ubuntu
+
+
+```
+#!bash
+
+echo 'Install utils'
+sudo apt-get wget unzip
+
+echo 'install cli-mono'
+sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 3FA7E0328081BFF6A14DA29AA6A19B38D3D831EF
+echo "deb http://download.mono-project.com/repo/debian wheezy main" | sudo tee /etc/apt/sources.list.d/mono-xamarin.list
+
+sudo apt-get install cli-mono
+
+echo 'Install OSript engine'
+wget http://ci.silverbulleters.org/job/1Script-Develop-Build/lastSuccessfulBuild/artifact/dist/OneScript-latest.zip -P /tmp
+sudo unzip -o -u /tmp/OneScript-latest.zip -d /usr/lib/oscript
+rm /tmp/OneScript-latest.zip
+
+mono /usr/lib/oscript/oscript.exe
+```
+
+
