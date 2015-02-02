@@ -6,10 +6,10 @@
 
 или
 
-    "C:\Program Files (x86)\OneScript\oscript.exe" "$(CURRENT_DIRECTORY)\start.os" -run "$(FULL_CURRENT_PATH)"
+    "C:\Program Files (x86)\OneScript\oscript.exe" "$(CURRENT_DIRECTORY)\testrunner.os" -run "$(FULL_CURRENT_PATH)"
 
 В случае ошибок в тестах/файле будет выдано окно консоли с описанием ошибки. 
 
 ## Пример запуска всех приемочных тестов ###
 
-    "C:\Program Files (x86)\OneScript\oscript.exe" "$(CURRENT_DIRECTORY)\start.os" -runall "$(CURRENT_DIRECTORY)"
+    "C:\Program Files (x86)\OneScript\oscript.exe" "$(CURRENT_DIRECTORY)\testrunner.os" -runall "$(CURRENT_DIRECTORY)"
